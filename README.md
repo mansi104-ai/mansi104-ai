@@ -10,7 +10,7 @@
   <a href="mailto:mansi1004.kalra@gmail.com"><b>Email</b></a>
 </p>
 
-I'm an **Associate Developer in Agentic CX at EXL**. I work on agents that stay inside their limits: they explain, they ask, and they hand over to a human when it matters.
+I'm an **Associate Developer in Agentic CX at EXL**. 
 
 ## Selected work
 
