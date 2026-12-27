@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Mansi Kalra, AI Engineer. I build agents people can trust." />
+  <img src="assets/intro.svg" width="100%" alt="Mansi Kalra, AI Engineer. I build agents people can trust." />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="mailto:mansi1004.kalra@gmail.com"><b>Email</b></a>
 </p>
 
-I'm an **Associate Developer in Agentic CX at EXL**. 
+I'm an **Associate Developer in Agentic CX at EXL**. I work on agents that stay inside their limits: they explain, they ask, and they hand over to a human when it matters.
 
 ## Selected work
 
@@ -18,7 +18,7 @@ I'm an **Associate Developer in Agentic CX at EXL**.
 <tr>
 <td width="50%" valign="top">
 
-### [MailWarden](https://mailwarden.fly.dev)
+### 📬 [MailWarden](https://mailwarden.fly.dev)
 **Gmail cleanup, one sender at a time.**
 Cleared about 15,000 emails from my own inbox in under 5 minutes. Consent first, no permanent delete.
 
@@ -27,7 +27,7 @@ Cleared about 15,000 emails from my own inbox in under 5 minutes. Consent first,
 </td>
 <td width="50%" valign="top">
 
-### [GuardianCX](https://github.com/mansi104-ai/EXL_capstone)
+### 🛡️ [GuardianCX](https://github.com/mansi104-ai/EXL_capstone)
 **Governed collections calls.**
 Nine agents, ten guardrails, human approval for high-risk guidance and a hash-chained audit trail.
 
@@ -38,7 +38,7 @@ Nine agents, ten guardrails, human approval for high-risk guidance and a hash-ch
 <tr>
 <td width="50%" valign="top">
 
-### [FINDEC](https://github.com/mansi104-ai/FINDEC-RS)
+### 📈 [FINDEC](https://github.com/mansi104-ai/FINDEC-RS)
 **Multi-agent financial decision support.**
 Paper accepted at IEEE DELCON 2026. [Live demo →](https://finity-chi.vercel.app)
 
@@ -47,7 +47,7 @@ Paper accepted at IEEE DELCON 2026. [Live demo →](https://finity-chi.vercel.ap
 </td>
 <td width="50%" valign="top">
 
-### [HeuriChain](https://github.com/mansi104-ai/heurichain)
+### ⛓️ [HeuriChain](https://github.com/mansi104-ai/heurichain)
 **Bitcoin chain analysis.**
 Parses raw block files and applies 9+ heuristics, offline. [Live demo →](https://heurichain.vercel.app)
 
