@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/intro.svg" width="100%" alt="Mansi Kalra, AI Engineer. I build agents people can trust." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
+    <img src="assets/intro-light.svg" width="100%" alt="Mansi Kalra, AI Engineer. I build agents people can trust." />
+  </picture>
 </p>
 
 <p align="center">
